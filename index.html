@@ -152,7 +152,7 @@
         }
         .btn-group { display: flex; gap: 18px; flex-wrap: wrap; margin: 34px 0 10px; }
         
-        /* УМЕНЬШЕННЫЙ БЛОК ДЛЯ ФОТО */
+        /* БЛОК ДЛЯ ФОТО — ИСПРАВЛЕНО, ЧТОБЫ НЕ ОБРЕЗАЛОСЬ */
         .hero-img-block {
             background: #fff;
             padding: 20px;
@@ -167,9 +167,9 @@
         }
         .hero-img-block img { 
             width: 100%; 
-            max-width: 300px; 
-            max-height: 280px; 
-            object-fit: cover; 
+            max-width: 300px; /* Ограничиваем ширину, чтобы не было гигантским */
+            height: auto; /* Высота подстраивается, чтобы не обрезать голову */
+            object-fit: contain; /* Показываем фото целиком, без обрезки */
             border-radius: 4px; 
             display: block; 
             margin: 0 auto;
@@ -569,17 +569,4 @@
         <div style="margin-top: 26px;">
             <p style="color: #d35400; margin-bottom: 12px; font-family: 'Forum', serif; letter-spacing: 1px;">📢 Поделиться сайтом с друзьями:</p>
             <div class="share-buttons">
-                <a href="https://vk.com/share.php?url=https://master-bratsk.ru/" target="_blank" class="share-vk">ВКонтакте</a>
-                <a href="https://connect.ok.ru/offer?url=https://master-bratsk.ru/" target="_blank" class="share-ok">Одноклассники</a>
-            </div>
-        </div>
-    </div>
-</main>
-
-<footer class="footer">
-    <div class="container">
-        <p><strong>Виталий, Мастер в Братске</strong> — строитель, мастер, человек.</p>
-        <p>Делаю руками, отвечаю за результат.</p>
-        <p style="margin-top:20px;">
-            📞 Телефон: <a href="tel:89294390444">8 929 439-04-44</a><br>
-            💬 Телеграм: <a href="
+                <a href="https://vk.com/share.php?url=https://master-bratsk.ru/" target="_blank" class="share-vk">ВКон
